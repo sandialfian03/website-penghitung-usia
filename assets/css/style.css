@@ -1,0 +1,22 @@
+body {
+  background: linear-gradient(to right, #4e342e, #bcaaa4);
+}
+.footer-transparent {
+  background-color: rgba(255, 255, 255, 0.2); /* putih transparan */
+  backdrop-filter: blur(5px); /* blur belakang agar lebih elegan */
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  color: #333;
+  font-size: 14px;
+}
+
+.footer-link {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #000;
+  text-decoration: underline;
+}
